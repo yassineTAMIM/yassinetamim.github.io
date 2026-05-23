@@ -2,486 +2,486 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
+    <meta name="description" content="Yassine TAMIM — Data Scientist specialised in Reinforcement Learning, MLOps and ML Deployment in Production. Available for CDI in France from October 2026.">
+    <title>Yassine TAMIM — Data Scientist</title>
     <link rel="stylesheet" href="styles/styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="icon" href="img\favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" href="img/favicon.ico" type="image/x-icon">
 </head>
-<body class="main-content">
-    <header class="container header active" id="home">
-        <div class="header-content">
-            <div class="left-header">
-                <div class="h-shape"></div>
-                <div class="image">
-                    <img src="img/hh.jpeg" alt="">
+<body>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">YT<span>.</span></a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <span class="badge"><i class="fas fa-circle"></i> Available for CDI &middot; October 2026 &middot; France</span>
+                    <h1>TAMIM <span class="accent">Yassine</span></h1>
+                    <p class="hero-role">Data Scientist</p>
+                    <p class="hero-sub">Reinforcement Learning &middot; MLOps &middot; ML Deployment in Production</p>
+                    <p class="hero-desc">
+                        CTI-accredited engineer from the Groupe des &Eacute;coles Centrales, specialised in ML, Reinforcement Learning and MLOps.
+                        Proven track record deploying models at scale — 600K+ records in production with full CI/CD pipelines and automated retraining.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="img/cv.pdf" class="btn btn-primary" target="_blank">
+                            <i class="fas fa-download"></i> Download CV
+                        </a>
+                        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+                    </div>
+                    <div class="hero-socials">
+                        <a href="https://github.com/yassine-tamim" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://linkedin.com/in/yassine-tamim" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="mailto:yassinetamim396@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    </div>
                 </div>
-            </div>
-            <div class="right-header">
-                <h1 class="name">
-                    Hi, I'm <span>TAMIM Yassine.</span>
-                    A Computer Science Engineering Student.
-                </h1>
-                <p>
-                    
-                    Currently in my gap year at École Centrale Lyon, pursuing Digital Lab Program, I have a strong expertise in mathematical optimization and programming. My proficiency in machine learning and deep learning tools, along with my experience in deploying results within interactive interfaces, showcase my flexibility                </p>
-                <div class="btn-con">
-                    <a href="img\cv.pdf" class="main-btn" target="_blank">
-                        <span class="btn-text">Download CV</span>
-                        <span class="btn-icon"><i class="fas fa-download"></i></span>
-                    </a>
-                </div>                
+                <div class="hero-image">
+                    <div class="img-wrapper">
+                        <img src="img/hh.jpeg" alt="Yassine TAMIM">
+                    </div>
+                </div>
             </div>
         </div>
-    </header>
-    <main>
-        <section class="container about" id="about">
-            <div class="main-title">
-                <h2>About <span>me</span><span class="bg-text">my stats</span></h2>
+    </section>
+
+    <section id="about" class="section-about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About <span class="accent">Me</span></h2>
+                <div class="section-line"></div>
             </div>
-            <div class="about-container">
-                <div class="left-about">
-                    <h4>Information About me</h4>
+            <div class="about-content">
+                <div class="about-text">
                     <p>
-                        I am an engineering student specializing in "Modeling and Decision Support"
-                         driven by my profound passion for mathematics and its practical applications. 
-                         My journey includes exploring a wide range of real-world problems 
-                         that mathematics can solve.<br /> <br /> 
-
-                         Furthermore, I have delved into Machine Learning and Data Science, 
-                         using my mathematical and probabilistic expertise to address practical 
-                         challenges. Additionally, I'm developing skills in web development 
-                         to present my solutions effectively. 
-        
+                        I'm a graduating Data Scientist and CTI-accredited engineer (Groupe des &Eacute;coles Centrales),
+                        specialised in Machine Learning, Reinforcement Learning, and MLOps. I've deployed production-grade
+                        ML systems on +600,000 records with full CI/CD pipelines and automated retraining.
                     </p>
-                    <div class="btn-con">
-                        <a href="img\cv.pdf" class="main-btn" target="_blank">
-                            <span class="btn-text">Download CV</span>
-                            <span class="btn-icon"><i class="fas fa-download"></i></span>
-                        </a>
-                    </div> 
+                    <p>
+                        With a strong mathematical foundation — stochastic processes, optimisation, statistics — I build
+                        solutions with measurable real-world impact: 90% debt recovery rates, 35% reduction in machine
+                        downtime, and simulation models serving metropolitan decision-makers. I master Databricks, Azure,
+                        and PySpark for large-scale industrial data analysis.
+                    </p>
+                    <a href="img/cv.pdf" class="btn btn-primary" target="_blank">
+                        <i class="fas fa-download"></i> Download CV
+                    </a>
                 </div>
-                <div class="right-about">
-                    <div class="about-item">
-                        <div class="abt-text">
-                            <p class="large-text">15+</p>
-                            <p class="small-text">Relevant Courses <br /> Completed</p>
-                        </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <span class="stat-number">4+</span>
+                        <span class="stat-label">Professional<br>Experiences</span>
                     </div>
-                    <div class="about-item">
-                        <div class="abt-text">
-                            <p class="large-text">10+</p>
-                            <p class="small-text">Coding Projects <br /> Developed</p>
-                        </div>
+                    <div class="stat-card">
+                        <span class="stat-number">600K+</span>
+                        <span class="stat-label">Records in<br>Production</span>
                     </div>
-                    <div class="about-item">
-                        <div class="abt-text">
-                            <p class="large-text">3+</p>
-                            <p class="small-text">Math Competitions <br /> Engaged In</p>
-                        </div>
+                    <div class="stat-card">
+                        <span class="stat-number">2+</span>
+                        <span class="stat-label">Research<br>Papers</span>
                     </div>
-                    <div class="about-item">
-                        <div class="abt-text">
-                            <p class="large-text">2+</p>
-                            <p class="small-text">Research Papers <br /> Contributed To</p>
-                        </div>
+                    <div class="stat-card">
+                        <span class="stat-number">3</span>
+                        <span class="stat-label">Languages<br>Spoken</span>
                     </div>
                 </div>
             </div>
-            <div class="about-stats">
-                <h4 class="stat-title">My Skills</h4>
-                <div class="progress-bars">
-                    <div class="progress-bar">
-                        <p class="prog-title">Node.js</p>
-                        <div class="progress-con">
-                            <p class="prog-text">80%</p>
-                            <div class="progress">
-                                <span class="html"></span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="progress-bar">
-                        <p class="prog-title">React</p>
-                        <div class="progress-con">
-                            <p class="prog-text">70%</p>
-                            <div class="progress">
-                                <span class="react"></span>
-                            </div>
-                        </div>
-                    </div>
+        </div>
+    </section>
 
-                    <div class="progress-bar">
-                        <p class="prog-title">Django</p>
-                        <div class="progress-con">
-                            <p class="prog-text">75%</p>
-                            <div class="progress">
-                                <span class="js"></span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="progress-bar">
-                        <p class="prog-title">Python</p>
-                        <div class="progress-con">
-                            <p class="prog-text">82%</p>
-                            <div class="progress">
-                                <span class="node"></span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="progress-bar">
-                        <p class="prog-title">MYSQL</p>
-                        <div class="progress-con">
-                            <p class="prog-text">75%</p>
-                            <div class="progress">
-                                <span class="python"></span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="progress-bar">
-                        <p class="prog-title">Power BI</p>
-                        <div class="progress-con">
-                            <p class="prog-text">87%</p>
-                            <div class="progress">
-                                <span class="css"></span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+    <section id="experience" class="section-experience">
+        <div class="container">
+            <div class="section-header">
+                <h2>Work <span class="accent">Experience</span></h2>
+                <div class="section-line"></div>
             </div>
-            
-        </section>
-        <section class="container about" id="education">
-            <div class="main-title">
-                <h2>Education <span>!</span><span class="bg-text"></span></h2>
-            </div>
-            <h4 class="stat-title">My Timeline</h4>
             <div class="timeline">
 
                 <div class="timeline-item">
-                    <div class="tl-icon">
-                        <i class="fas fa-graduation-cap"></i>
+                    <div class="tl-dot"></div>
+                    <div class="tl-card">
+                        <div class="tl-header">
+                            <div>
+                                <h3>Data Scientist — Digitalisation &amp; Industrial Optimisation</h3>
+                                <span class="tl-company">SAUNIER DUVAL &mdash; Vaillant Group &middot; Nantes, France</span>
+                            </div>
+                            <span class="tl-date current">Mar 2026 &ndash; Sep 2026 &middot; Current</span>
+                        </div>
+                        <ul class="tl-bullets">
+                            <li>Designed Databricks pipelines (PySpark, Unity Catalog) for multi-source industrial energy analysis across 3 years of data — automatic outlier detection and quality report generation</li>
+                            <li>Built a complete Power BI Design System for the plant (6 SQDCP themes, documentation, integration guide) — standardising data visualisation across the industrial site</li>
+                        </ul>
+                        <div class="tl-tags">
+                            <span class="tag">Databricks</span>
+                            <span class="tag">PySpark</span>
+                            <span class="tag">Power BI</span>
+                            <span class="tag">Azure</span>
+                            <span class="tag">Unity Catalog</span>
+                        </div>
                     </div>
-                    <p class="tl-duration">2024 - Present</p>
-                    <h5>Engineering Student<span> - Centrale LYON</span></h5>
-                    <p>
-                        Pursuing a gap year in the Digital Lab program, which focuses on working on various real-life projects related to digitalization and artificial intelligence.
-                    </p>
                 </div>
-                
+
                 <div class="timeline-item">
-                    <div class="tl-icon">
-                        <i class="fas fa-graduation-cap"></i>
+                    <div class="tl-dot"></div>
+                    <div class="tl-card">
+                        <div class="tl-header">
+                            <div>
+                                <h3>Data Scientist — Reinforcement Learning &amp; MLOps</h3>
+                                <span class="tl-company">BLITZ BUSINESS SERVICE &middot; Lyon, France</span>
+                            </div>
+                            <span class="tl-date">Mar 2025 &ndash; Aug 2025</span>
+                        </div>
+                        <ul class="tl-bullets">
+                            <li>Designed &amp; deployed a production RL system (n-step TD) for debt recovery prioritisation — <strong>90% recovery rate on 60% of cases</strong>, significantly reducing operational costs</li>
+                            <li>Resolved cold-start problem via incomplete history exploitation on <strong>+600,000 records</strong> in production</li>
+                            <li>Full MLOps stack: temporal feature engineering, weekly auto-retraining, CI/CD deployment (TeamCity), model performance monitoring</li>
+                            <li>Comparative study of RL algorithms (Monte Carlo, LSTD, LSMC, n-step TD variants) — argued selection of n-step TD for its incremental learning performance on incomplete data</li>
+                        </ul>
+                        <div class="tl-tags">
+                            <span class="tag">Reinforcement Learning</span>
+                            <span class="tag">n-step TD</span>
+                            <span class="tag">MLOps</span>
+                            <span class="tag">CI/CD</span>
+                            <span class="tag">TeamCity</span>
+                            <span class="tag">Python</span>
+                        </div>
                     </div>
-                    <p class="tl-duration">2022 - 2024</p>
-                    <h5>Engineering Student<span> - Ecole Centrale Casablanca (ECC)</span></h5>
-                    <p>
-                        Pursuing engineering degree in "DATA science / Modeling and Decision Support".
-                    </p>
                 </div>
-                
+
                 <div class="timeline-item">
-                    <div class="tl-icon">
-                        <i class="fas fa-graduation-cap"></i>
+                    <div class="tl-dot"></div>
+                    <div class="tl-card">
+                        <div class="tl-header">
+                            <div>
+                                <h3>Project Lead — Modelling &amp; Simulation</h3>
+                                <span class="tl-company">ERASME &mdash; UrbanLab, M&eacute;tropole de Lyon &middot; Lyon, France</span>
+                            </div>
+                            <span class="tl-date">Jan 2025 &ndash; Mar 2025</span>
+                        </div>
+                        <ul class="tl-bullets">
+                            <li>Led a team of 4 building an interactive simulation platform (Insight Maker) for Lyon Metropolitan decision-makers</li>
+                            <li>Modelled tourism/sustainability/economy interactions and quantified the impact of 5 financial levers on urban development</li>
+                        </ul>
+                        <div class="tl-tags">
+                            <span class="tag">Simulation</span>
+                            <span class="tag">Systems Modelling</span>
+                            <span class="tag">Project Management</span>
+                        </div>
                     </div>
-                    <p class="tl-duration">2020 - 2022</p>
-                    <h5>Preparatory Classes<span> - CPGE Ibn Abdoun</span></h5>
-                    <p>
-                        Completed preparatory classes in Mathematics, Physics, and computer Sciences (MPSI/MP).
-                    </p>
                 </div>
-                
+
                 <div class="timeline-item">
-                    <div class="tl-icon">
-                        <i class="fas fa-graduation-cap"></i>
+                    <div class="tl-dot"></div>
+                    <div class="tl-card">
+                        <div class="tl-header">
+                            <div>
+                                <h3>Software Developer — Predictive Maintenance</h3>
+                                <span class="tl-company">PROINSUR &middot; Tanger, Morocco</span>
+                            </div>
+                            <span class="tl-date">Nov 2023 &ndash; Feb 2024</span>
+                        </div>
+                        <ul class="tl-bullets">
+                            <li>Digitised maintenance tracking for 25+ injection machines (Django/MySQL), replacing a 100% paper-based system with real-time traceability</li>
+                            <li>Built a predictive maintenance algorithm reducing unplanned machine downtime by <strong>35%</strong></li>
+                            <li>Delivered Power BI dashboards for production and maintenance KPI monitoring</li>
+                        </ul>
+                        <div class="tl-tags">
+                            <span class="tag">Django</span>
+                            <span class="tag">MySQL</span>
+                            <span class="tag">Power BI</span>
+                            <span class="tag">Predictive ML</span>
+                        </div>
                     </div>
-                    <p class="tl-duration">2019 - 2020</p>
-                    <h5>High School Diploma<span> - Lycee Ibn Yassine</span></h5>
-                    <p>
-                        Achieved a "Very Good" grade in the Science Mathématique "A" program.
-                    </p>
                 </div>
-                
+
             </div>
-            
-        </section>
-        <section class="container" id="project">
-            <div class="main-title">
-                <h2>My <span>Projects</span><span class="bg-text"></span></h2>
+        </div>
+    </section>
+
+    <section id="skills" class="section-skills">
+        <div class="container">
+            <div class="section-header">
+                <h2>Technical <span class="accent">Skills</span></h2>
+                <div class="section-line"></div>
             </div>
-            <p class="port-text">
-                Here is some of my work that I've done in various programming languages.
+            <div class="skills-grid">
+                <div class="skill-group">
+                    <h3 class="skill-group-title"><i class="fas fa-brain"></i> ML / AI</h3>
+                    <div class="skill-chips">
+                        <span class="chip">Reinforcement Learning</span>
+                        <span class="chip">Deep Learning</span>
+                        <span class="chip">NLP</span>
+                        <span class="chip">RAG</span>
+                        <span class="chip">LangChain</span>
+                        <span class="chip">Computer Vision</span>
+                        <span class="chip">PyTorch</span>
+                        <span class="chip">TensorFlow</span>
+                        <span class="chip">Scikit-learn</span>
+                        <span class="chip">XGBoost</span>
+                        <span class="chip">Transformers</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3 class="skill-group-title"><i class="fas fa-cloud"></i> Data &amp; Cloud</h3>
+                    <div class="skill-chips">
+                        <span class="chip">Databricks</span>
+                        <span class="chip">PySpark</span>
+                        <span class="chip">Azure</span>
+                        <span class="chip">Power BI</span>
+                        <span class="chip">MLflow</span>
+                        <span class="chip">Docker</span>
+                        <span class="chip">SQL</span>
+                        <span class="chip">FAISS</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3 class="skill-group-title"><i class="fas fa-cogs"></i> MLOps &amp; Dev</h3>
+                    <div class="skill-chips">
+                        <span class="chip">CI/CD (TeamCity)</span>
+                        <span class="chip">Model Versioning</span>
+                        <span class="chip">Monitoring</span>
+                        <span class="chip">Django</span>
+                        <span class="chip">PostgreSQL</span>
+                        <span class="chip">Git</span>
+                        <span class="chip">Bash</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3 class="skill-group-title"><i class="fas fa-code"></i> Languages</h3>
+                    <div class="skill-chips">
+                        <span class="chip">Python</span>
+                        <span class="chip">R</span>
+                        <span class="chip">SQL</span>
+                        <span class="chip chip-lang">French &mdash; DALF C1</span>
+                        <span class="chip chip-lang">English &mdash; TOEIC 945 (C1)</span>
+                        <span class="chip chip-lang">Arabic &mdash; Native</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section-projects">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured <span class="accent">Projects</span></h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="projects-grid">
+
+                <div class="project-card">
+                    <div class="project-accent-bar"></div>
+                    <div class="project-body">
+                        <div class="project-meta">
+                            <span class="project-tag-main">NLP &middot; Semantic Search</span>
+                        </div>
+                        <h3>Semantic CV/Job Matching Engine</h3>
+                        <p class="project-client">Forvis Mazars</p>
+                        <p class="project-desc">Hybrid matching system combining BM25, semantic embeddings and LLM reranking. Transparent scoring with XAI explanations. Full pipeline: ingestion &rarr; vectorisation &rarr; hybrid retrieval &rarr; evaluation (Recall@k, MRR).</p>
+                        <div class="project-stack">
+                            <span class="chip">Python</span>
+                            <span class="chip">Transformers</span>
+                            <span class="chip">FAISS</span>
+                            <span class="chip">LangChain</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-accent-bar"></div>
+                    <div class="project-body">
+                        <div class="project-meta">
+                            <span class="project-tag-main">Reinforcement Learning &middot; MLOps</span>
+                        </div>
+                        <h3>RL Debt Recovery System</h3>
+                        <p class="project-client">Blitz Business Service</p>
+                        <p class="project-desc">n-step TD RL system deployed in production on 600K+ records. 90% recovery rate while contacting only 60% of cases. Full MLOps stack: weekly auto-retraining, CI/CD deployment (TeamCity), model performance monitoring.</p>
+                        <div class="project-stack">
+                            <span class="chip">n-step TD</span>
+                            <span class="chip">Python</span>
+                            <span class="chip">TeamCity</span>
+                            <span class="chip">MLflow</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-accent-bar"></div>
+                    <div class="project-body">
+                        <div class="project-meta">
+                            <span class="project-tag-main">Computer Vision &middot; Research</span>
+                            <a href="img/Handwritten Character Recognition.pdf" class="project-link" target="_blank"><i class="fas fa-file-pdf"></i></a>
+                        </div>
+                        <h3>OCR Medical Prescriptions</h3>
+                        <p class="project-client">Research Publication</p>
+                        <p class="project-desc">Co-authored a publication on CNN architectures for handwritten medical prescription recognition. Advanced segmentation techniques delivering substantial performance improvements over baseline OCR systems.</p>
+                        <div class="project-stack">
+                            <span class="chip">PyTorch</span>
+                            <span class="chip">OpenCV</span>
+                            <span class="chip">CNN</span>
+                            <span class="chip">Segmentation</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-accent-bar"></div>
+                    <div class="project-body">
+                        <div class="project-meta">
+                            <span class="project-tag-main">NLP &middot; Legal Tech</span>
+                            <a href="img/Soutenance Projet Innovation .pdf" class="project-link" target="_blank"><i class="fas fa-file-pdf"></i></a>
+                        </div>
+                        <h3>BERT Legal Analysis Tool</h3>
+                        <p class="project-client">Academic Project &mdash; &Eacute;cole Centrale</p>
+                        <p class="project-desc">Legal analysis tool leveraging BERT for commercial law applications. Automated extraction and classification of contractual clauses, enabling rapid legal document analysis.</p>
+                        <div class="project-stack">
+                            <span class="chip">BERT</span>
+                            <span class="chip">Transformers</span>
+                            <span class="chip">Python</span>
+                            <span class="chip">NLP</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-accent-bar"></div>
+                    <div class="project-body">
+                        <div class="project-meta">
+                            <span class="project-tag-main">MLOps &middot; Industrial IoT</span>
+                        </div>
+                        <h3>Predictive Maintenance Platform</h3>
+                        <p class="project-client">PROINSUR</p>
+                        <p class="project-desc">Full-stack maintenance tracking app (Django/MySQL) for 25+ injection machines. Predictive ML algorithm reducing unplanned downtime by 35%, replacing a 100% paper-based system. Power BI dashboards for production KPIs.</p>
+                        <div class="project-stack">
+                            <span class="chip">Django</span>
+                            <span class="chip">MySQL</span>
+                            <span class="chip">Power BI</span>
+                            <span class="chip">Predictive ML</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="section-education">
+        <div class="container">
+            <div class="section-header">
+                <h2>Education <span class="accent">&amp; Training</span></h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="timeline">
+
+                <div class="timeline-item">
+                    <div class="tl-dot"></div>
+                    <div class="tl-card">
+                        <div class="tl-header">
+                            <div>
+                                <h3>Dipl&ocirc;me d'Ing&eacute;nieur — Data Science &amp; Digitalisation</h3>
+                                <span class="tl-company">&Eacute;cole Centrale Casablanca &mdash; Groupe des &Eacute;coles Centrales &middot; Casablanca, Morocco</span>
+                            </div>
+                            <span class="tl-date">2022 &ndash; 2026</span>
+                        </div>
+                        <p>CTI-accredited engineering degree (label EUR-ACE). Specialisation in ML, Deep Learning, NLP, Computer Vision, Reinforcement Learning, Time Series, Big Data, RAG, Docker. Advanced mathematics: probability, stochastic processes, optimisation, graph theory, statistics.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="tl-dot"></div>
+                    <div class="tl-card">
+                        <div class="tl-header">
+                            <div>
+                                <h3>Digital Lab Exchange Programme — AI &amp; Digital Innovation</h3>
+                                <span class="tl-company">&Eacute;cole Centrale de Lyon &middot; Lyon, France</span>
+                            </div>
+                            <span class="tl-date">Sep 2024 &ndash; Aug 2025</span>
+                        </div>
+                        <p>Exchange year within the Centrale network. Operational deployment of ML solutions in collaboration with industry partners (LIRIS, ERASME/M&eacute;tropole de Lyon). Focus on digital transformation and applied AI for real-world impact.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="tl-dot"></div>
+                    <div class="tl-card">
+                        <div class="tl-header">
+                            <div>
+                                <h3>Preparatory Classes MPSI-MP</h3>
+                                <span class="tl-company">Lyc&eacute;e Ibn Abdoun &middot; Khouribga, Morocco</span>
+                            </div>
+                            <span class="tl-date">2020 &ndash; 2022</span>
+                        </div>
+                        <p>Intensive programme in mathematics, physics, and computer science. <strong>CNC national ranking: top 6% (157th / 2,500 candidates)</strong>.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section-contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get In <span class="accent">Touch</span></h2>
+                <div class="section-line"></div>
+            </div>
+            <p class="contact-intro">
+                I'm actively looking for CDI opportunities in France starting October 2026.
+                If you have an interesting role or just want to connect, feel free to reach out.
             </p>
-            
-            <div class="portfolios">
-                <div class="portfolio-item">
-                    <div class="image">
-                        <img src="img/stage.png" alt="">
-                    </div>
-                    <div class="hover-items">
-                        <h3>Web Development</h3>
-                        <p>Implementation of a web-based intern management system for the Human Resources department.</p>
-                        
-                        <div class="icons">
-                            <a href="img\Rapport de stage OCP.pdf" class="icon" target="_blank">
-                                <i class="fas fa-file-pdf"></i>
-
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            
-                <div class="portfolio-item">
-                    <div class="image">
-                        <img src="img/tnx.png" alt="">
-                    </div>
-                    <div class="hover-items">
-                        <h3>Node.js/React Development</h3>
-                        <p>Led an agile team to develop a web platform, contributing to frontend design with React.js for a seamless user experience, backend API implementation with Node.js and Express.js, and optimized database management on Azure MySQL.</p>
-                        
-                        <div class="icons">
-                            <a href="img\Documentation_Thankward.pdf" class="icon" target="_blank">
-                                <i class="fas fa-file-pdf"></i>
-
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            
-                <div class="portfolio-item">
-                    <div class="image">
-                        <img src="img/ai.png" alt="">
-                    </div>
-                    <div class="hover-items">
-                        <h3>Django Development</h3>
-                        <p>Designing and Implementing an Advanced System for Efficient Company Inventory Tracking and Management.</p>
-                        
-                        <div class="icons">
-                            <a href="img\Rapport de stage mission Ai_2024_ TAMIM Yassine.pdf" class="icon" target="_blank">
-                                <i class="fas fa-file-pdf"></i>
-
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            
-            
-                <div class="portfolio-item">
-                    <div class="image">
-                        <img src="img/scient.PNG" alt="">
-                    </div>
-                    <div class="hover-items">
-                        <h3>CNN Research Paper</h3>
-                        <p>OCR and CNNs for Improved Medical Prescription Handwriting Recognition.</p>
-                        
-                        <div class="icons">
-                            <a href="img\Handwritten Character Recognition.pdf" class="icon" target="_blank">
-                                <i class="fas fa-file-pdf"></i>
-
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="portfolio-item">
-                    <div class="image">
-                        <img src="img/innov.png" alt="">
-                    </div>
-                    <div class="hover-items">
-                        <h3>BERT-Powered Text Analysis </h3>
-                        <p>Creation of a legal analysis tool leveraging the BERT model, specifically for commercial law applications.</p>
-                        
-                        <div class="icons">
-                            <a href="img\Soutenance Projet Innovation .pdf" class="icon" target="_blank">
-                                <i class="fas fa-file-pdf"></i>
-
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="portfolio-item">
-                    <div class="image">
-                        <img src="img/PBI.png" alt="">
-                    </div>
-                    <div class="hover-items">
-                        <h3>Power Bi Dashboard</h3>
-                        <p>
-                            Designed and implemented an advanced, interactive Power BI dashboard for efficient maintenance tracking and machine management.</p> 
-                        <div class="icons">
-                            <a href="#" class="icon">
-                                <i class="fas fa-file-pdf"></i>
-
-                            </a>
-                        </div>
-                    </div>
-                </div>
+            <div class="contact-cards">
+                <a href="mailto:yassinetamim396@gmail.com" class="contact-card">
+                    <i class="fas fa-envelope"></i>
+                    <span>yassinetamim396@gmail.com</span>
+                </a>
+                <a href="tel:+33759396265" class="contact-card">
+                    <i class="fas fa-phone"></i>
+                    <span>+33 7 59 39 62 65</span>
+                </a>
+                <a href="https://linkedin.com/in/yassine-tamim" target="_blank" class="contact-card">
+                    <i class="fab fa-linkedin-in"></i>
+                    <span>linkedin.com/in/yassine-tamim</span>
+                </a>
+                <a href="https://github.com/yassine-tamim" target="_blank" class="contact-card">
+                    <i class="fab fa-github"></i>
+                    <span>github.com/yassine-tamim</span>
+                </a>
             </div>
-            
-        </section>
-        <section class="container" id="certification">
-            <div class="blogs-content">
-                <div class="main-title">
-                    <h2>Online <span>Certifications</span><span class="bg-text"> </span></h2>
-                </div>
-                <div class="blogs">
-                    
-                    <div class="blog">
-                        <img src="img/C1.png" alt="">
-                        <div class="blog-text">
-                            <h4>
-                                <a href="https://coursera.org/share/7f014cb660b245a004fd3d5d35a8a4ce" target="_blank">Client Needs and Software Requirements</a>
-                            </h4>
-                            <p>
-                                Gain insights into understanding and analyzing client needs and essential software requirements, a crucial skill for effective software development.
-                            </p>
-                        </div>
-                    </div>
-                    
-                    <div class="blog">
-                        <img src="img/C2.png" alt="">
-                        <div class="blog-text">
-                            <h4>
-                                <a href="https://coursera.org/share/8f17055e198636148bf0809f5a4dd7df" target="_blank">Python for Data Science, AI & Development</a>
-                            </h4>
-                            <p>
-                                Explore the world of Python and its applications in Data Science, Artificial Intelligence, and software development.  
-                            </p>
-                        </div>
-                    </div>
-                    <div class="blog">
-                        <img src="img/C3.png" alt="">
-                        <div class="blog-text">
-                            <h4>
-                                <a href="https://coursera.org/share/727ff306fc83fec327df35ede35a5ab8" target="_blank"> Scrum Master Training</a>
-                            </h4>
-                            <p>
-                                Learn the fundamentals of Scrum Master training, a framework for agile project management, to enhance team collaboration and project efficiency. 
-                            </p>
-                        </div>
-                    </div>
-                    <div class="blog">
-                        <img src="img/C4.png" alt="">
-                        <div class="blog-text">
-                            <h4>
-                                <a href="https://coursera.org/share/887f935d2897b82b8a8edec83f15977f" target="_blank">Google Project Management</a>
-                            </h4>
-                            <p>
-                                Acquire knowledge in Google Project Management techniques and tools for successful project planning and execution.  
-                            </p>
-                        </div>
-                    </div>
-                    <div class="blog">
-                        <img src="img/C5.png" alt="">
-                        <div class="blog-text">
-                            <h4>
-                                <a href="https://coursera.org/share/41398a6fbd288fd331bf48f540b249f6" target="_blank">Software Engineering: Modeling Software Systems usig UML</a>
-                            </h4>
-                            <p>
-                                Dive into the realm of Software Engineering and understand how to model complex software systems using the Unified Modeling Language (UML).
-                            </p>
-                        </div>
-                    </div>
-                </div>
+            <div class="contact-location">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Lyon, Auvergne-Rh&ocirc;ne-Alpes, France &mdash; Open to relocation across France</span>
             </div>
-        </section>
-        <section class="container contact" id="contact">
-            <div class="contact-container">
-              <div class="main-title">
-                <h2>Contact <span>Me</span><span class="bg-text">Contact</span></h2>
-              </div>
-              <div class="contact-content-con">
-                <div class="left-contact">
-                  <h4>Contact Me Here</h4>
-                  <p>
-                    Thank you for visiting my portfolio. I'm eager to connect with you and discuss potential opportunities, collaborations, or simply have a chat.
-                    Feel free to reach out through any of the following : <br></br>
-                    
-                  </p>
-                  <div class="contact-info">
-                    <div class="contact-item">
-                        <div class="icon">
-                          <i class="fas fa-map-marker-alt"></i>
-                        </div>
-                        <div class="text">
-                          <p class="center-text">
-                            <strong>Location:</strong> Lyon, Auvergne-Rhône-Alpes, France
-                          </p>
-                        </div>
-                      </div>
-                      
-                      <div class="contact-item">
-                        <div class="icon">
-                          <i class="fas fa-envelope"></i>
-                        </div>
-                        <div class="text">
-                          <p class="center-text">
-                            <strong>Email:</strong> 
-                            <a href="mailto:yassine.tamim@etu.ec-lyon.fr">yassine.tamim@etu.ec-lyon.fr</a>
-                          </p>
-                        </div>
-                      </div>
-                      
-                      <div class="contact-item">
-                        <div class="icon">
-                          <i class="fas fa-phone"></i>
-                        </div>
-                        <div class="text">
-                          <p class="center-text">
-                            <strong>Mobile:</strong> 
-                            <a href="tel:+33751185360">+33 7 51 18 53 60</a>
-                          </p>
-                        </div>
-                      </div>
-                      
-                  </div>
-                  <div class="contact-icons">
-                    <div class="contact-icon">
-                      <a href="https://www.facebook.com" target="_blank">
-                        <i class="fab fa-facebook-f"></i>
-                      </a>
-                      <a href="https://twitter.com" target="_blank">
-                        <i class="fab fa-twitter"></i>
-                      </a>
-                      <a href="https://github.com/yassineTAMIM" target="_blank">
-                        <i class="fab fa-github"></i>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </section>
-          
-          
-        
-    </main>
+        </div>
+    </section>
 
-    <div class="controls">
-        <div class="control active-btn" data-id="home" >
-            <i class="fas fa-home"></i>
+    <footer class="footer">
+        <div class="container">
+            <p>TAMIM Yassine &middot; <span class="accent">Data Scientist</span></p>
         </div>
-        <div class="control" data-id="about">
-            <i class="fas fa-user"></i>
-        </div>
-        <div class="control" data-id="education">
-            <i class="fas fa-user-graduate"></i>
-        </div>
-        <div class="control" data-id="project">
-            <i class="fas fa-briefcase"></i>
-        </div>
-        <div class="control" data-id="certification">
-            <i class="far fa-newspaper"></i>
-        </div>
-        <div class="control" data-id="contact">
-            <i class="fas fa-envelope-open"></i>
-        </div>
-    </div>
-    <div class="theme-btn">
-        <i class="fas fa-adjust"></i>
-    </div>
+    </footer>
+
     <script src="app.js"></script>
 </body>
 </html>
