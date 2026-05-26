@@ -14,10 +14,11 @@
         });
     });
 
+    // Active nav link on scroll
     const sections = document.querySelectorAll('section[id]');
     const links = navLinks.querySelectorAll('a');
 
-    const observer = new IntersectionObserver(entries => {
+    const sectionObserver = new IntersectionObserver(entries => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
                 links.forEach(link => {
@@ -30,5 +31,23 @@
         });
     }, { rootMargin: '-45% 0px -45% 0px' });
 
-    sections.forEach(s => observer.observe(s));
+    sections.forEach(s => sectionObserver.observe(s));
+
+    // Scroll reveal
+    const revealObserver = new IntersectionObserver(entries => {
+        entries.forEach((entry, i) => {
+            if (entry.isIntersecting) {
+                const delay = entry.target.dataset.delay || 0;
+                setTimeout(() => {
+                    entry.target.classList.add('visible');
+                }, delay);
+                revealObserver.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.reveal').forEach((el, i) => {
+        el.dataset.delay = (i % 4) * 80;
+        revealObserver.observe(el);
+    });
 })();
